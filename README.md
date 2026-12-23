@@ -1,0 +1,2 @@
+# Week2_SQL_Practical_Results
+Internship repository
